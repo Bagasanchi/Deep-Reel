@@ -1,0 +1,3 @@
+{ "title": "Deep Reel", "version": "1.0.0", "bg": "#1f8fc6", "scripts": ["game.js"],
+  "sfx": ["click","splash","pop","bubble","thud","ratchet","coins","coin","win","drip","error","dingding"],
+  "font": { "name": "Lilita One (Juan Montoreano)", "file": "@fontsource/lilita-one/files/lilita-one-latin-400-normal.woff2" } }

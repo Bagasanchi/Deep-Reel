@@ -1,0 +1,7 @@
+{
+  "advertisement": {
+    "interstitial": { "placements": [ { "id": "after_dive" } ] },
+    "rewarded": { "placements": [ { "id": "double_coins" } ] }
+  },
+  "device": { "useBuiltInOrientationPopup": false }
+}
